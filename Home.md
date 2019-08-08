@@ -6,13 +6,13 @@ BinckBank OpenAPI is a Restful API Platform to access BinckBank's trading servic
 
 ##  FAQ
 
-_Q: Are ETF products and quotes covered by Binck OpenApi?_
+_Q: Are ETF products and quotes covered by Binck OpenApi?_<br/>
 
 A: All instruments available on the Binck website are available in the API. 
 
 
 
-_Q: Are there lists available for leveraged products such as ETF's and Turbo's?
+_Q: Are there lists available for leveraged products such as ETF's and Turbo's?<br/>
 
 A: Using the GET /instruments search endpoint you can easily find different types of instrument types such as trackers. For example:
 
