@@ -5,6 +5,7 @@ BinckBank OpenAPI is a Restful API Platform to access BinckBank's trading servic
 ##  FAQ
 
 _Q: Are ETF products and quotes covered by Binck OpenApi?_
+
 A: All instruments available on the Binck website are available in the API. 
 
 
