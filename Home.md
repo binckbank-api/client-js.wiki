@@ -12,3 +12,6 @@ A: All instruments available on the Binck website are available in the API.
 _Q: Are there lists available for leveraged products such as ETF's and Turbo's?_\
 A: Using the GET /instruments search endpoint you can easily find different types of instrument types such as trackers, for example:\
 `curl "https://api.binck.com/api/v1/instruments?searchText=IE00B3XXRP09&accountNumber=743399293&includeTickSizes=true&range=0-0&instrumentType=tracker" -H "Accept: application/json; charset=utf-8" -H "Accept-Language: en-US,en;q=0.5" --compressed -H "Content-Type: application/json; charset=utf-8" -H "Authorization: Bearer YOUR-BEARER-TOKEN" -H "Origin: http://localhost" -H "DNT: 1" -H "Connection: keep-alive"`
+
+_Q: The bearer token lasts one hour, is it possible to extend this client side with a refresh token?_\
+A: The bearer token lasts for one hour, but can be refreshed using a refresh token. This can be done 23 times. Sessions can last for 24 hours if kept active. A request at least every 15 minutes would be necessary in this case.
