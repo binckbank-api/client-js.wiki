@@ -15,3 +15,6 @@ A: Using the GET /instruments search endpoint you can easily find different type
 
 _Q: The bearer token lasts one hour, is it possible to extend this client side with a refresh token?_\
 A: The bearer token lasts for one hour, but can be refreshed using a refresh token. This can be done 23 times. Sessions can last for 24 hours if kept active. A request at least every 15 minutes would be necessary in this case.
+
+_Q: Can I send the authorization params in the URL for getting a token?
+A: While this action will get you a token, it will return an unauthorized error when it's used because the token was retrieved with the client data exposed. The params need to be send in the request body according to the 0Auth2 flow.
