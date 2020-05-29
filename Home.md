@@ -20,7 +20,8 @@ _Q: Can I send the authorization params in the URL for getting a token_?\
 A: While this action will get you a token, it will return an unauthorized error when it's used because the token was retrieved with the client data exposed. The params need to be send in the request body according to the 0Auth2 flow.
 
 _Q: Is there a client library for Java?\
-A: Yes, see the [ASP.NET Core SignalR Java client](https://docs.microsoft.com/en-us/aspnet/core/signalr/java-client?view=aspnetcore-3.1 "ASP.NET Core SignalR Java client").
+A: Yes, see the [ASP.NET Core SignalR Java client](https://docs.microsoft.com/en-us/aspnet/core/signalr/java-client?view=aspnetcore-3.1 "ASP.NET Core SignalR Java client").\
+We don't support .NET Core 5, so don't link the version 5 into your POM.
 
 _Q: Can I get a token valid for 90 days?\
 A: This is a trading API, so we need the customer to actively consent for a thirdparty accessing his or her data. So for this reason the answer is no.
